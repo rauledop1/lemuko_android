@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lemuko</string>
+    <string name="title_activity_maps">Map</string>
+    <string name="action_load_kmz">Cargar Ruta KMZ</string>
+</resources>

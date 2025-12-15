@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.lemuko.app-merged_res-33:/drawable_ic_upload.xml.flat",
+        "source": "com.lemuko.app-main-35:/drawable/ic_upload.xml"
+    },
+    {
+        "merged": "com.lemuko.app-merged_res-33:/layout_activity_main.xml.flat",
+        "source": "com.lemuko.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.lemuko.app-merged_res-33:/xml_data_extraction_rules.xml.flat",
+        "source": "com.lemuko.app-main-35:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.lemuko.app-merged_res-33:/xml_backup_rules.xml.flat",
+        "source": "com.lemuko.app-main-35:/xml/backup_rules.xml"
+    }
+]
